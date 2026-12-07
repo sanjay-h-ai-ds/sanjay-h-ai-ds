@@ -7,7 +7,7 @@
 ---
 
 ## 🔧 Technical Skills
-- Python
+- Java
 - Machine Learning
 - Deep Learning
 - Computer Vision
