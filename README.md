@@ -10,10 +10,9 @@
 - Java
 - Machine Learning
 - Deep Learning
-- Computer Vision
-- OpenCV
+- HTML & CSS
 - TensorFlow / Keras
-- NumPy
+- Python
 - MySQL
 
 ---
